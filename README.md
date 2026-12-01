@@ -1,587 +1,389 @@
 # AI-ML-Training-Daily-Diary
 Daily progress and learning records of 4-week AI/ML training program 
 
-
 # AI/ML Industrial Training – Daily Diary
 
 **Training Period:** 22 June 2026 – 22 July 2026  
-**Duration:** 1 Month (4 Weeks)  
+**Duration:** 1 Month  
 **Domain:** Artificial Intelligence and Machine Learning  
-**Final Project:** AeroSense – Air Quality Index (AQI) Prediction System
+**Project:** AeroSense – AQI Prediction System
 
 ---
 
-# WEEK 1 – Introduction to AI, ML and Python Programming
+# WEEK 1 – Introduction to AI, ML and Python
 
-## Day 1 – 22 June 2026
+## Day 1 – Monday, 22 June 2026
 ### Introduction to AI/ML Training
-
-**Topics Covered:**
 - Started the one-month Artificial Intelligence and Machine Learning training program.
-- Understood the training objectives, schedule and expected learning outcomes.
-- Learned about the importance of Artificial Intelligence in modern technology.
-- Discussed how AI and ML are used to solve real-world problems.
-- Explored different career opportunities in the AI/ML domain.
+- Understood the training objectives and learning outcomes.
+- Learned about the importance of AI in modern technology.
+- Discussed real-world applications of AI and Machine Learning.
+- Explored the basic workflow of AI/ML-based projects.
 
 **Practical Learning:**
-- Understood the overall development process of an AI/ML-based project.
-- Explored examples of AI-powered applications used in daily life.
+- Explored examples of AI-powered applications.
+- Understood how AI can solve real-world problems.
 
-**Learning Outcome:** Gained a basic understanding of the AI/ML field and the practical goals of the training program.
+**Learning Outcome:** Gained a basic understanding of Artificial Intelligence and Machine Learning.
 
-## Day 2 – 23 June 2026
+## Day 2 – Tuesday, 23 June 2026
 ### Fundamentals of Artificial Intelligence
-
-**Topics Covered:**
-- Studied the basic definition and concepts of Artificial Intelligence.
-- Learned about the development and evolution of AI technology.
-- Explored different types of Artificial Intelligence.
-- Understood the difference between traditional programming and AI-based systems.
-- Discussed applications of AI in healthcare, education, banking and transportation.
+- Studied the definition and fundamentals of Artificial Intelligence.
+- Learned about the evolution of AI technology.
+- Explored different types of AI.
+- Understood the difference between traditional programming and AI.
+- Discussed applications of AI in healthcare, education and transportation.
 
 **Practical Learning:**
-- Identified different AI-based applications used in everyday life.
-- Studied how intelligent systems make decisions based on available information.
+- Identified AI-based applications used in everyday life.
+- Explored how intelligent systems process information.
 
-**Learning Outcome:** Developed a clear understanding of Artificial Intelligence and its importance in different industries.
+**Learning Outcome:** Developed an understanding of AI concepts and applications.
 
-## Day 3 – 24 June 2026
+## Day 3 – Wednesday, 24 June 2026
 ### Introduction to Machine Learning
-
-**Topics Covered:**
-- Learned the fundamental concepts of Machine Learning.
-- Studied how computers learn patterns from historical data.
-- Explored supervised, unsupervised and reinforcement learning.
-- Understood the difference between classification and regression.
-- Learned about datasets, features, labels and predictions.
+- Learned the basic concepts of Machine Learning.
+- Studied supervised, unsupervised and reinforcement learning.
+- Understood classification and regression.
+- Learned about datasets, features and target variables.
+- Explored how machines learn patterns from historical data.
 
 **Practical Learning:**
-- Explored simple examples of prediction-based applications.
-- Understood how Machine Learning models use input data to generate outputs.
+- Explored simple prediction-based examples.
+- Understood the basic working of ML models.
 
-**Learning Outcome:** Understood the basic working principles of Machine Learning and its different learning approaches.
+**Learning Outcome:** Understood the different approaches and applications of Machine Learning.
 
-## Day 4 – 25 June 2026
+## Day 4 – Thursday, 25 June 2026
 ### Python Programming Fundamentals
-
-**Topics Covered:**
-- Introduction to Python and its importance in AI/ML development.
-- Learned about Python syntax, variables and data types.
-- Studied integers, floating-point numbers, strings and Boolean values.
+- Learned Python syntax and basic programming concepts.
+- Studied variables and different data types.
 - Practiced arithmetic, comparison and logical operators.
-- Understood the use of input and output functions.
+- Learned input and output functions.
+- Understood why Python is widely used in AI/ML development.
 
 **Practical Learning:**
 - Wrote basic Python programs.
-- Practiced simple mathematical calculations.
-- Worked with variables and different data types.
+- Practiced mathematical calculations and variable operations.
 
-**Learning Outcome:** Developed a foundation in Python programming for further AI/ML implementation.
+**Learning Outcome:** Developed a foundation in Python programming.
 
-## Day 5 – 26 June 2026
+## Day 5 – Friday, 26 June 2026
 ### Conditional Statements and Loops
-
-**Topics Covered:**
-- Studied conditional statements such as if, elif and else.
-- Learned how decision-making works in Python.
-- Explored for loops and while loops.
+- Studied if, elif and else statements.
+- Learned for and while loops.
 - Understood break, continue and pass statements.
-- Learned how loops help automate repetitive tasks.
+- Practiced decision-making using conditional statements.
+- Explored repetitive operations using loops.
 
 **Practical Learning:**
-- Created programs using conditional statements.
-- Practiced multiplication tables and number-based problems.
-- Implemented simple logical programming exercises.
+- Created basic programs using loops and conditions.
+- Practiced number-based programming problems.
 
-**Learning Outcome:** Improved problem-solving skills using Python control structures.
-
-## Day 6 – 27 June 2026
-### Python Data Structures
-
-**Topics Covered:**
-- Introduction to Python's built-in data structures.
-- Studied lists, tuples, sets and dictionaries.
-- Learned indexing, slicing and accessing elements.
-- Practiced adding, removing and updating data.
-- Understood the differences between mutable and immutable data structures.
-
-**Practical Learning:**
-- Created programs using lists and dictionaries.
-- Performed basic operations on collections of data.
-- Practiced storing and retrieving structured information.
-
-**Learning Outcome:** Understood how Python data structures are useful for organizing and processing information.
-
-## Day 7 – 28 June 2026
-### Functions and Weekly Revision
-
-**Topics Covered:**
-- Learned how to define and call functions in Python.
-- Studied function parameters and return values.
-- Understood the concept of reusable code.
-- Explored built-in and user-defined functions.
-- Revised Python fundamentals covered throughout the first week.
-
-**Practical Learning:**
-- Developed small programs using functions.
-- Practiced combining loops, conditions and functions.
-- Solved basic programming exercises.
-
-**Learning Outcome:** Strengthened Python fundamentals and developed a better understanding of structured programming.
+**Learning Outcome:** Improved logical thinking and Python problem-solving skills.
 
 ---
 
 # WEEK 2 – Python Libraries and Data Analysis
 
-## Day 8 – 29 June 2026
-### Introduction to NumPy
-
-**Topics Covered:**
-- Studied the NumPy library and its importance in scientific computing.
-- Learned about NumPy arrays and their characteristics.
-- Explored one-dimensional and multidimensional arrays.
-- Studied array indexing, slicing and reshaping.
-- Learned basic mathematical and statistical operations.
+## Day 6 – Monday, 29 June 2026
+### Python Data Structures and Functions
+- Studied lists, tuples, sets and dictionaries.
+- Learned indexing and slicing operations.
+- Understood mutable and immutable data structures.
+- Learned how to define and call functions.
+- Explored function arguments and return values.
 
 **Practical Learning:**
-- Created NumPy arrays using Python.
-- Performed addition, subtraction and multiplication operations.
+- Created programs using lists and dictionaries.
+- Practiced writing reusable functions.
+
+**Learning Outcome:** Understood how to organize data and write structured Python programs.
+
+## Day 7 – Tuesday, 30 June 2026
+### Introduction to NumPy
+- Learned about the NumPy library.
+- Studied one-dimensional and multidimensional arrays.
+- Practiced array creation and indexing.
+- Explored mathematical and statistical operations.
+- Understood the importance of NumPy in numerical computing.
+
+**Practical Learning:**
+- Created arrays using NumPy.
+- Performed basic mathematical operations.
 - Practiced finding minimum, maximum and average values.
 
-**Learning Outcome:** Understood how NumPy simplifies numerical calculations and supports Machine Learning applications.
+**Learning Outcome:** Gained practical knowledge of numerical computing using NumPy.
 
-## Day 9 – 30 June 2026
+## Day 8 – Wednesday, 1 July 2026
 ### Introduction to Pandas
-
-**Topics Covered:**
-- Learned about Pandas and its role in data analysis.
-- Studied Series and DataFrame structures.
-- Explored reading CSV files into Python.
-- Learned how to display rows, columns and dataset information.
-- Practiced selecting and filtering specific data.
+- Studied the Pandas library and its applications.
+- Learned about Series and DataFrame.
+- Explored loading CSV files.
+- Practiced selecting and filtering dataset records.
+- Learned head(), tail(), info() and describe() functions.
 
 **Practical Learning:**
 - Loaded sample datasets using Pandas.
-- Used head(), tail(), info() and describe() functions.
 - Performed basic data manipulation operations.
 
-**Learning Outcome:** Gained practical knowledge of handling structured datasets using Pandas.
+**Learning Outcome:** Understood how Pandas helps in handling structured datasets.
 
-## Day 10 – 1 July 2026
+## Day 9 – Thursday, 2 July 2026
 ### Data Cleaning and Preprocessing
-
-**Topics Covered:**
-- Understood the importance of data quality in Machine Learning.
-- Studied missing values and duplicate records.
-- Learned techniques for handling incomplete datasets.
-- Explored data type conversion and inconsistent values.
-- Understood the importance of preparing data before model training.
+- Studied the importance of data preprocessing.
+- Learned about missing values and duplicate records.
+- Explored data type conversion.
+- Understood methods for handling incomplete datasets.
+- Learned how data quality affects ML model performance.
 
 **Practical Learning:**
-- Identified missing values in sample datasets.
-- Practiced using Pandas functions to clean data.
-- Explored methods for removing duplicate records.
+- Identified missing values in datasets.
+- Practiced cleaning data using Pandas.
 - Prepared datasets for further analysis.
 
-**Learning Outcome:** Learned how to improve dataset quality through data cleaning and preprocessing.
+**Learning Outcome:** Learned how to prepare clean and structured data for Machine Learning.
 
-## Day 11 – 2 July 2026
-### Data Visualization Using Python
-
-**Topics Covered:**
-- Studied the importance of visual representation of data.
-- Learned the basics of Matplotlib and Seaborn.
-- Explored line charts, bar charts and histograms.
-- Understood how graphs help identify trends and patterns.
-- Studied the importance of selecting suitable visualizations.
+## Day 10 – Friday, 3 July 2026
+### Data Visualization and Exploratory Data Analysis
+- Studied the fundamentals of data visualization.
+- Explored Matplotlib and Seaborn libraries.
+- Learned about line charts, bar charts and histograms.
+- Studied mean, median and standard deviation.
+- Understood Exploratory Data Analysis (EDA).
 
 **Practical Learning:**
-- Created basic charts using Python.
-- Visualized numerical data through graphs.
-- Practiced adding titles, labels and legends.
+- Created graphs using Python.
+- Analyzed sample datasets.
+- Explored patterns and relationships between variables.
 
-**Learning Outcome:** Developed the ability to understand and communicate data insights through visualizations.
-
-## Day 12 – 3 July 2026
-### Exploratory Data Analysis (EDA)
-
-**Topics Covered:**
-- Studied the concept and objectives of Exploratory Data Analysis.
-- Learned how to understand the structure of a dataset.
-- Explored statistical measures such as mean, median and standard deviation.
-- Studied relationships between different variables.
-- Understood the importance of identifying outliers and unusual patterns.
-
-**Practical Learning:**
-- Performed basic EDA on sample datasets.
-- Used statistical summaries to understand data distributions.
-- Created graphs to explore relationships between variables.
-
-**Learning Outcome:** Learned how to analyze datasets before applying Machine Learning algorithms.
-
-## Day 13 – 4 July 2026
-### Introduction to Machine Learning Algorithms
-
-**Topics Covered:**
-- Studied the working principles of Machine Learning algorithms.
-- Explored regression and classification techniques.
-- Understood the concepts of training data and testing data.
-- Learned about features and target variables.
-- Discussed the importance of selecting suitable algorithms.
-
-**Practical Learning:**
-- Explored simple prediction examples.
-- Understood how algorithms identify patterns from training datasets.
-- Studied the basic workflow of a Machine Learning model.
-
-**Learning Outcome:** Developed an understanding of different Machine Learning approaches and their applications.
-
-## Day 14 – 5 July 2026
-### Weekly Revision and Practical Exercises
-
-**Topics Covered:**
-- Revised Python programming fundamentals.
-- Reviewed NumPy and Pandas operations.
-- Revisited data cleaning and preprocessing techniques.
-- Revised visualization and EDA concepts.
-- Discussed the practical applications of the libraries studied.
-
-**Practical Learning:**
-- Practiced loading and analyzing datasets.
-- Created basic visualizations.
-- Performed data manipulation exercises using Python libraries.
-
-**Learning Outcome:** Consolidated the concepts learned during the second week and prepared for Machine Learning implementation.
+**Learning Outcome:** Developed the ability to analyze and visualize datasets.
 
 ---
 
 # WEEK 3 – Machine Learning Algorithms and Project Planning
 
-## Day 15 – 6 July 2026
+## Day 11 – Monday, 6 July 2026
 ### Introduction to Scikit-learn
-
-**Topics Covered:**
-- Learned about the Scikit-learn Machine Learning library.
-- Explored its role in developing predictive models.
-- Studied the basic Machine Learning workflow.
-- Understood train-test splitting.
-- Explored the fit() and predict() methods.
+- Learned about the Scikit-learn library.
+- Studied its importance in Machine Learning development.
+- Explored dataset splitting techniques.
+- Understood training and testing datasets.
+- Learned about fit() and predict() methods.
 
 **Practical Learning:**
-- Imported Scikit-learn modules in Python.
+- Imported Scikit-learn modules.
 - Practiced splitting datasets into training and testing sets.
-- Explored basic model training and prediction.
+- Explored basic model training.
 
-**Learning Outcome:** Understood how Scikit-learn simplifies the implementation of Machine Learning algorithms.
+**Learning Outcome:** Understood the basic implementation of Machine Learning models.
 
-## Day 16 – 7 July 2026
-### Linear Regression and Prediction
-
-**Topics Covered:**
+## Day 12 – Tuesday, 7 July 2026
+### Linear Regression
 - Studied the concept of regression analysis.
-- Learned the basic working of Linear Regression.
-- Understood the relationship between input variables and continuous output values.
-- Explored dependent and independent variables.
-- Discussed real-world applications of regression models.
+- Learned the working of Linear Regression.
+- Understood independent and dependent variables.
+- Explored continuous-value prediction.
+- Discussed real-world applications of regression.
 
 **Practical Learning:**
 - Implemented a basic Linear Regression model.
 - Trained the model using sample data.
-- Generated predictions and observed the output.
+- Generated predictions.
 
-**Learning Outcome:** Gained practical understanding of regression-based prediction systems.
+**Learning Outcome:** Gained practical knowledge of regression-based prediction.
 
-## Day 17 – 8 July 2026
-### Decision Tree and Random Forest Algorithms
-
-**Topics Covered:**
+## Day 13 – Wednesday, 8 July 2026
+### Decision Tree and Random Forest
 - Studied the Decision Tree algorithm.
-- Understood how decision-making is represented through tree structures.
-- Learned the basic working of Random Forest.
-- Explored how multiple decision trees contribute to predictions.
-- Compared the general characteristics of different tree-based algorithms.
+- Learned how decision trees make predictions.
+- Explored the working of Random Forest.
+- Understood how multiple decision trees contribute to predictions.
+- Compared different tree-based algorithms.
 
 **Practical Learning:**
-- Explored Decision Tree and Random Forest implementations.
+- Implemented Decision Tree and Random Forest models.
 - Practiced model training using Scikit-learn.
-- Observed the predictions generated by different models.
+- Observed prediction results.
 
-**Learning Outcome:** Understood the working principles and applications of tree-based Machine Learning algorithms.
+**Learning Outcome:** Understood the working principles of tree-based ML algorithms.
 
-## Day 18 – 9 July 2026
+## Day 14 – Thursday, 9 July 2026
 ### Model Training and Testing
-
-**Topics Covered:**
-- Learned the complete process of training a Machine Learning model.
-- Studied the importance of training and testing datasets.
-- Understood how models learn from available data.
-- Explored the prediction process using trained models.
-- Learned about overfitting and underfitting.
+- Learned the complete process of model training.
+- Studied the importance of training and testing data.
+- Understood how ML models learn patterns.
+- Explored overfitting and underfitting.
+- Learned how trained models generate predictions.
 
 **Practical Learning:**
 - Prepared datasets for model training.
 - Applied train-test splitting.
-- Trained sample Machine Learning models.
 - Generated predictions using testing data.
 
-**Learning Outcome:** Gained practical knowledge of building and testing Machine Learning models.
+**Learning Outcome:** Developed practical understanding of model training and testing.
 
-## Day 19 – 10 July 2026
+## Day 15 – Friday, 10 July 2026
 ### Model Evaluation Techniques
-
-**Topics Covered:**
-- Understood why model evaluation is necessary.
-- Studied Mean Absolute Error (MAE).
-- Learned Mean Squared Error (MSE).
-- Explored Root Mean Squared Error (RMSE).
-- Studied the R² score and its importance in regression problems.
+- Studied the importance of model evaluation.
+- Learned Mean Absolute Error (MAE).
+- Explored Mean Squared Error (MSE).
+- Studied Root Mean Squared Error (RMSE).
+- Understood the R² score.
 
 **Practical Learning:**
-- Evaluated predictions using different performance metrics.
+- Evaluated predictions using different metrics.
 - Compared actual and predicted values.
-- Observed how evaluation metrics help measure model performance.
+- Analyzed model performance.
 
-**Learning Outcome:** Learned how to analyze and compare the performance of regression models.
-
-## Day 20 – 11 July 2026
-### Introduction to Air Quality Index (AQI)
-
-**Topics Covered:**
-- Studied the concept and importance of Air Quality Index.
-- Learned about major air pollutants.
-- Explored PM2.5 and PM10 particulate matter.
-- Studied gaseous pollutants such as NO2, CO, SO2 and O3.
-- Understood how air pollution affects environmental and public health.
-
-**Practical Learning:**
-- Explored air quality datasets.
-- Identified different pollutant parameters.
-- Studied the relationship between pollution levels and AQI.
-
-**Learning Outcome:** Developed an understanding of air pollution data and the need for AQI monitoring and prediction.
-
-## Day 21 – 12 July 2026
-### Project Planning – AQI Prediction System
-
-**Topics Covered:**
-- Discussed the development of an AI/ML-based AQI Prediction System.
-- Identified air pollution monitoring as the main problem area.
-- Defined the objectives and expected features of the project.
-- Explored the role of Machine Learning in predicting AQI values.
-- Planned the use of Python, Pandas, Scikit-learn and Streamlit.
-
-**Practical Learning:**
-- Identified the important input parameters required for prediction.
-- Planned the overall project workflow.
-- Discussed the structure of the dashboard and prediction module.
-
-**Learning Outcome:** Established the project requirements and development approach for the AQI Prediction System.
+**Learning Outcome:** Learned how to evaluate and compare Machine Learning models.
 
 ---
 
 # WEEK 4 – AQI Prediction System Development
 
-## Day 22 – 13 July 2026
-### Dataset Collection and Understanding
+## Day 16 – Monday, 13 July 2026
+### Introduction to Air Quality Index
+- Studied the concept and importance of AQI.
+- Learned about PM2.5 and PM10 particulate matter.
+- Explored gaseous pollutants such as NO2, CO, SO2 and O3.
+- Understood the environmental effects of air pollution.
+- Discussed the importance of air quality monitoring.
 
-**Topics Covered:**
-- Explored datasets related to air pollution and air quality.
-- Studied the structure of historical AQI datasets.
-- Identified important pollutant parameters such as PM2.5, PM10, NO2, CO, SO2 and O3.
-- Learned how different features contribute to AQI analysis.
-- Understood the importance of relevant and reliable data.
+**Practical Learning:**
+- Explored air quality datasets.
+- Identified important pollutant parameters.
+- Studied the relationship between pollution levels and AQI.
+
+**Learning Outcome:** Developed an understanding of air pollution data and AQI prediction.
+
+## Day 17 – Tuesday, 14 July 2026
+### Project Planning and Dataset Collection
+- Planned the development of an AI/ML-based AQI Prediction System.
+- Identified the main objectives of the project.
+- Explored historical air quality datasets.
+- Studied dataset structure and pollutant parameters.
+- Identified relevant input features and target variables.
 
 **Practical Learning:**
 - Loaded AQI datasets using Pandas.
 - Explored dataset columns and records.
-- Examined different types of air quality information.
-- Identified the target variable for prediction.
+- Planned the overall project workflow.
 
-**Learning Outcome:** Gained practical knowledge of working with air quality datasets.
+**Learning Outcome:** Established the requirements and development approach for the AQI project.
 
-## Day 23 – 14 July 2026
-### AQI Dataset Preprocessing
-
-**Topics Covered:**
-- Studied data preprocessing techniques specifically for AQI datasets.
-- Examined missing values and duplicate records.
-- Understood how inconsistent data can affect predictions.
-- Explored the selection of relevant features.
-- Prepared the dataset for Machine Learning model development.
+## Day 18 – Wednesday, 15 July 2026
+### AQI Data Preprocessing and Model Development
+- Studied preprocessing techniques for AQI datasets.
+- Examined missing and duplicate values.
+- Prepared relevant features for prediction.
+- Applied Machine Learning algorithms to air quality data.
+- Worked on training and testing prediction models.
 
 **Practical Learning:**
-- Loaded and inspected AQI data using Pandas.
-- Applied data cleaning techniques.
-- Explored the pollutant columns and AQI values.
-- Prepared the data for model training and testing.
-
-**Learning Outcome:** Improved understanding of preparing real-world environmental data for Machine Learning applications.
-
-## Day 24 – 15 July 2026
-### Development of AQI Prediction Models
-
-**Topics Covered:**
-- Started implementing the AQI Prediction System.
-- Applied Machine Learning concepts to the air quality dataset.
-- Explored regression algorithms for predicting AQI values.
-- Worked on preparing input features and target values.
-- Understood how trained models generate predictions.
-
-**Practical Learning:**
-- Implemented Machine Learning models using Scikit-learn.
-- Worked on model training and testing.
+- Cleaned and prepared AQI datasets.
+- Implemented regression-based prediction models.
 - Generated sample AQI predictions.
-- Reviewed the outputs produced by the models.
 
-**Learning Outcome:** Gained hands-on experience in applying Machine Learning algorithms to an environmental prediction problem.
+**Learning Outcome:** Gained hands-on experience in applying ML techniques to environmental data.
 
-## Day 25 – 16 July 2026
+## Day 19 – Thursday, 16 July 2026
 ### Model Comparison and Performance Analysis
-
-**Topics Covered:**
-- Studied the importance of comparing different prediction models.
-- Evaluated Linear Regression, Decision Tree and Random Forest models.
-- Reviewed performance using RMSE and R² score.
-- Understood the relationship between prediction errors and model accuracy.
-- Explored the importance of selecting an appropriate model.
+- Compared Linear Regression, Decision Tree and Random Forest.
+- Evaluated models using RMSE and R² score.
+- Analyzed the differences between model predictions.
+- Understood the importance of selecting suitable models.
+- Reviewed the overall prediction performance.
 
 **Practical Learning:**
-- Compared the performance of multiple models.
-- Analyzed evaluation results.
-- Observed differences in model predictions.
-- Reviewed the results to understand model performance.
+- Compared evaluation results.
+- Analyzed model performance.
+- Reviewed prediction outputs.
 
-**Learning Outcome:** Learned how model comparison helps in selecting suitable algorithms for the AQI prediction task.
+**Learning Outcome:** Learned how to compare and evaluate different prediction models.
 
-## Day 26 – 17 July 2026
+## Day 20 – Friday, 17 July 2026
 ### Introduction to Streamlit
-
-**Topics Covered:**
 - Learned about Streamlit and its applications.
-- Understood how Python scripts can be converted into interactive web applications.
-- Explored Streamlit layout and interface components.
-- Studied text, buttons, input fields and selection widgets.
-- Understood how Streamlit can be integrated with Machine Learning models.
+- Understood how Python applications can be converted into web applications.
+- Explored Streamlit layout components.
+- Studied input fields, buttons and selection widgets.
+- Learned how ML models can be integrated with Streamlit.
 
 **Practical Learning:**
-- Set up the Streamlit development environment.
+- Set up the Streamlit environment.
 - Created a basic dashboard.
 - Practiced displaying text, charts and interactive components.
-- Explored running applications locally.
 
-**Learning Outcome:** Developed an understanding of building interactive Machine Learning applications using Streamlit.
-
-## Day 27 – 18 July 2026
-### AQI Dashboard Interface Development
-
-**Topics Covered:**
-- Started developing the user interface of the AQI Prediction System.
-- Planned the dashboard structure and layout.
-- Identified the input fields required for pollutant parameters.
-- Explored methods for displaying prediction results.
-- Studied how visualizations improve user understanding.
-
-**Practical Learning:**
-- Created the initial Streamlit dashboard.
-- Added input fields for air quality parameters.
-- Worked on displaying AQI-related information.
-- Explored the integration of charts and graphs.
-
-**Learning Outcome:** Gained practical experience in developing a user-friendly interface for an AI/ML application.
-
-## Day 28 – 19 July 2026
-### Integration of Machine Learning Model with Dashboard
-
-**Topics Covered:**
-- Studied how a trained model can be connected to a web application.
-- Worked on integrating the AQI prediction functionality.
-- Explored the flow of user inputs through the prediction system.
-- Understood how prediction results can be displayed dynamically.
-- Reviewed the relationship between the frontend interface and the ML model.
-
-**Practical Learning:**
-- Integrated model prediction functionality into Streamlit.
-- Connected pollutant inputs with the prediction process.
-- Worked on displaying generated AQI values.
-- Reviewed the overall application workflow.
-
-**Learning Outcome:** Understood the practical integration of Machine Learning models with interactive web applications.
+**Learning Outcome:** Understood how to develop interactive applications using Streamlit.
 
 ---
 
-# FINAL PROJECT COMPLETION
+# FINAL PROJECT DEVELOPMENT AND COMPLETION
 
-## Day 29 – 20 July 2026
-### Dashboard Enhancement and Visualization
-
-**Topics Covered:**
-- Worked on improving the overall AQI dashboard.
-- Reviewed the layout and presentation of the application.
-- Explored better ways to display AQI predictions.
-- Improved the organization of graphs and analytical information.
-- Reviewed the user interaction process.
+## Day 21 – Monday, 20 July 2026
+### AQI Dashboard Development
+- Started developing the AQI Prediction System dashboard.
+- Planned the user interface and dashboard layout.
+- Added input fields for pollutant parameters.
+- Worked on displaying AQI prediction results.
+- Explored graphical representation of air quality data.
 
 **Practical Learning:**
-- Worked on dashboard improvements using Streamlit.
-- Reviewed graphical representations of air quality data.
-- Checked the display of prediction results.
-- Improved the overall presentation of the project.
+- Developed the initial Streamlit dashboard.
+- Added interactive input components.
+- Worked on displaying prediction information.
 
-**Learning Outcome:** Improved the usability and presentation of the AQI Prediction System.
+**Learning Outcome:** Gained practical experience in developing an interactive AQI dashboard.
 
-## Day 30 – 21 July 2026
-### Project Testing and Documentation
-
-**Topics Covered:**
-- Reviewed the complete AQI Prediction System.
-- Studied the importance of application testing.
-- Checked the prediction workflow and dashboard components.
-- Reviewed the Machine Learning models and evaluation results.
-- Worked on preparing project documentation.
-
-**Practical Learning:**
+## Day 22 – Tuesday, 21 July 2026
+### Model Integration, Testing and Documentation
+- Integrated the trained Machine Learning model with Streamlit.
+- Worked on connecting user inputs with the prediction process.
+- Reviewed the dashboard functionality.
 - Tested the application using different input values.
-- Reviewed the generated AQI predictions.
-- Checked the working of the dashboard.
-- Organized project files and documentation.
-
-**Learning Outcome:** Improved understanding of testing, debugging and documenting an AI/ML-based application.
-
-## Day 31 – 22 July 2026
-### Final Review and Training Completion
-
-**Topics Covered:**
-- Completed the one-month AI/ML training program.
-- Revised the concepts of Python programming and Machine Learning.
-- Reviewed the data analysis and preprocessing techniques.
-- Summarized the development process of the AQI Prediction System.
-- Reviewed the practical knowledge gained throughout the training.
+- Prepared project-related documentation.
 
 **Practical Learning:**
-- Conducted a final review of the AQI project.
-- Reviewed the working of the prediction dashboard.
-- Organized the project files and learning records.
-- Summarized the major technical skills developed during the training.
+- Checked the prediction workflow.
+- Reviewed generated AQI values.
+- Organized project files and documentation.
+- Reviewed the overall application performance.
 
-**Learning Outcome:** Successfully completed the training period with practical exposure to Python, data analysis, Machine Learning and Streamlit application development.
+**Learning Outcome:** Understood model integration, application testing and project documentation.
+
+## Day 23 – Wednesday, 22 July 2026
+### Final Review and Training Completion
+- Completed the one-month AI/ML training program.
+- Revised Python programming and Machine Learning concepts.
+- Reviewed data preprocessing and model evaluation techniques.
+- Conducted a final review of the AQI Prediction System.
+- Summarized the technical skills developed during the training.
+
+**Practical Learning:**
+- Reviewed the working of the AQI dashboard.
+- Organized the final project files.
+- Summarized the complete project development process.
+
+**Learning Outcome:** Successfully completed the training with practical exposure to Python, Machine Learning, data analysis and Streamlit application development.
 
 ---
 
 # Overall Training Outcomes
 
-During this one-month training program, I gained practical knowledge and developed skills in the following areas:
+During this training program, I gained practical knowledge in:
 
 1. Python Programming Fundamentals
-2. Artificial Intelligence and Machine Learning Concepts
-3. NumPy and Pandas Libraries
+2. Artificial Intelligence and Machine Learning
+3. NumPy and Pandas
 4. Data Cleaning and Preprocessing
-5. Exploratory Data Analysis (EDA)
-6. Data Visualization using Matplotlib and Seaborn
+5. Exploratory Data Analysis
+6. Data Visualization
 7. Machine Learning Algorithms
 8. Model Training and Testing
-9. Regression Model Evaluation
+9. Model Evaluation Techniques
 10. Streamlit Dashboard Development
-11. Integration of ML Models with Web Applications
+11. ML Model Integration
 12. Project Testing and Documentation
 
 # Final Project Details
@@ -594,7 +396,7 @@ During this one-month training program, I gained practical knowledge and develop
 
 AeroSense is an AI/ML-based project designed to analyze air quality parameters and predict the Air Quality Index. The system uses environmental pollutant information such as PM2.5, PM10, NO2, CO, SO2 and O3 to generate AQI predictions.
 
-The project uses Python and Machine Learning techniques for data processing, model development and prediction. Streamlit is used to provide an interactive dashboard where users can enter pollutant values and view prediction results along with graphical representations.
+The project uses Python and Machine Learning techniques for data processing, model development and prediction. Streamlit provides an interactive dashboard where users can enter pollutant values and view prediction results along with graphical representations.
 
 **Technologies Used:**
 - Python
@@ -605,7 +407,7 @@ The project uses Python and Machine Learning techniques for data processing, mod
 - Seaborn
 - Streamlit
 
-**Conclusion:**
+## Conclusion
 
 The one-month training program provided valuable practical exposure to Artificial Intelligence and Machine Learning. It helped me understand how theoretical concepts can be applied to real-world problems through programming, data analysis and predictive modeling.
 
